@@ -1,0 +1,68 @@
+<!DOCTYPE html> 
+<html lang="ru"> 
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О нас - Pion</title> 
+    <link rel="stylesheet" href="css/style.css"> 
+    <link rel="stylesheet" href="css/components.css"> 
+</head>
+<body>
+    
+    <div class="header">
+        <h1>Pion</h1> 
+        
+        <!-- Навигационное меню -->
+        <nav class="category-links">
+            <a href="index.html" class="category-link">Главная</a> <!-- Ссылка на главную -->
+            <a href="about.html" class="category-link active">О нас</a> <!-- Текущая активная страница -->
+            <a href="contacts.html" class="category-link">Контакты</a> <!-- Ссылка на контакты -->
+        </nav>
+
+        <!-- Иконки пользовательского интерфейса -->
+        <div class="header-icons">
+            <div class="icon-wrapper">
+                <img src="icon/profil2.png" alt="Профиль" class="icon"> <!-- Иконка профиля -->
+            </div>
+            <div class="icon-wrapper">
+                <img src="icon/love.png" alt="Избранное" class="icon"> <!-- Иконка избранного -->
+            </div>
+            <div class="icon-wrapper">
+                <img src="icon/korz.png" alt="Корзина" class="icon"> <!-- Иконка корзины -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Основной контент страницы -->
+    <div class="content">
+        <h2>О нас | Pion</h2> <!-- Заголовок страницы -->
+        <p1>Pion — ваш стильный спутник в мире моды. Мы создаём коллекции для тех, кто ценит современный дизайн, качество и комфорт в повседневной жизни.</p1> <!-- Описание компании -->
+        <br><br> <!-- Двойной перенос строки -->
+        <p2>Мы тщательно отбираем одежду и аксессуары, чтобы предложить вам актуальные модели, которые подчеркнут индивидуальность и легко впишутся в любой гардероб. Для нас важно, чтобы вы не только выглядели отлично, но и чувствовали себя уверенно.</p2> <!-- Продолжение описания -->
+        <br><br> 
+        <p3>Присоединяйтесь к Pion — найдите свой уникальный образ вместе с нами.</p3> <!-- Призыв к действию -->
+
+        <!-- Виджет курсов валют (будет заполнен через API) -->
+        <div id="currency-rates" class="currency-widget"></div> <!-- Контейнер для валют -->
+    </div>
+
+    
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="footer-text">© Pion 2021–2025. Все права защищены.</p> 
+            <div class="footer-links"> 
+                <a href="contacts.html">Контакты</a>
+                <a href="about.html">О нас</a>
+                <a href="#">Социальные сети</a>
+                <a href="#">Подарочные карты</a>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-to-top">↑</button> <!-- Стрелка вверх -->
+
+    <!-- Подключение JavaScript файлов -->
+    <script src="js/api.js"></script> <!-- Скрипт для работы с API (валюты) -->
+    <script src="js/script.js"></script> 
+</body>
+</html>

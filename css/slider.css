@@ -1,0 +1,58 @@
+/* Слайдер */
+.slider {
+    position: relative; /* контейнер слайдера */
+    max-width: 1200px; /* максимальная ширина */
+    margin: 20px auto; /* центрирование */
+    height: 300px; /* высота */
+    overflow: hidden; /* скрыть лишнее */
+    border-radius: 10px; /* скругленные углы */
+}
+
+/* Один слайд */
+.slide {
+    position: absolute; /* накладываются друг на друга */
+    top: 0;
+    left: 0;
+    width: 100%; /* занимает весь контейнер */
+    height: 100%;
+    opacity: 0; /* невидимый */
+    transition: opacity 0.5s ease; /* плавное появление */
+}
+
+.slide.active {
+    opacity: 1; /* видимый слайд */
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* заполняет контейнер без искажений */
+}
+
+/* Кнопки вперед/назад */
+.slider-btn {
+    position: absolute; /* позиция в контейнере */
+    top: 50%; /* посередине по вертикали */
+    transform: translateY(-50%);
+    background-color: #ef77f4b3; /* прозрачный розовый */
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%; /* круглые */
+    font-size: 20px; /* стрелки */
+    cursor: pointer; /* рука при наведении */
+    z-index: 10; /* поверх слайдов */
+}
+
+.slider-btn:hover {
+    background-color: #ef77f4e6; /* темнее при наведении */
+}
+
+.prev-btn {
+    left: 10px; /* слева */
+}
+
+.next-btn {
+    right: 10px; /* справа */
+}

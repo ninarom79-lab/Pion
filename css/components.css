@@ -1,0 +1,87 @@
+/* Кнопка "Наверх" */
+.scroll-to-top {
+    position: fixed; /* Фиксированное позиционирование */
+    bottom: 30px; /* Отступ снизу */
+    right: 30px; /* Отступ справа */
+    width: 50px; /* Ширина кнопки */
+    height: 50px; /* Высота кнопки */
+    background-color: #ef77f4; /* Основной цвет (розовый) */
+    color: white; /* Цвет текста */
+    border: none; /* Без рамки */
+    border-radius: 50%; /* Круглая форма */
+    font-size: 20px; /* Размер шрифта */
+    cursor: pointer; /* Указатель при наведении */
+    opacity: 0; /* Невидима по умолчанию */
+    transition: opacity 0.3s ease; /* Плавное появление */
+    z-index: 1000; /* Поверх всех элементов */
+}
+
+.scroll-to-top.show {
+    opacity: 1; /* Видимость при добавлении класса */
+}
+
+.scroll-to-top:hover {
+    background-color: #e548ddd5; /* Цвет при наведении (темнее) */
+}
+
+/* Навигация по категориям */
+.category-links {
+    display: flex; /* Гибкий контейнер */
+    gap: 20px; /* Расстояние между ссылками */
+    margin: 0 20px; /* Горизонтальные отступы */
+}
+
+.category-link {
+    color: #000000; /* Черный текст */
+    text-decoration: none; /* Без подчеркивания */
+    font-size: 16px; /* Размер шрифта */
+    font-weight: 500; /* Средняя жирность */
+    padding: 8px 15px; /* Внутренние отступы */
+    border-radius: 20px; /* Закругленные углы */
+    transition: all 0.3s ease; /* Плавные переходы */
+    white-space: nowrap; /* Запрет переноса текста */
+}
+
+.category-link:hover {
+    background-color: #f0f0f0; /* Светло-серый фон при наведении */
+}
+
+.category-link.active {
+    background-color: #ef77f4; /* Розовый фон активной ссылки */
+    color: white; /* Белый текст активной ссылки */
+}
+
+/* Подвал сайта */
+.footer {
+    background-color: #ef77f4; /* Розовый фон */
+    color: white; /* Белый текст */
+    padding: 10px; /* Внутренние отступы */
+    text-align: center; /* Выравнивание по центру */
+    margin-top: 40px; /* Отступ сверху */
+}
+
+.footer-content {
+    display: flex; /* Гибкий контейнер */
+    justify-content: center; /* Центрирование по горизонтали */
+    align-items: center; /* Центрирование по вертикали */
+    gap: 40px; /* Расстояние между элементами */
+    flex-wrap: wrap; /* Перенос на новую строку */
+}
+
+.footer-text {
+    margin: 0; /* Без внешних отступов */
+    white-space: nowrap; /* Запрет переноса текста */
+}
+
+.footer-links {
+    margin-top: 0; /* Без отступа сверху */
+    display: flex; /* Гибкий контейнер */
+    gap: 20px; /* Расстояние между ссылками */
+}
+
+.footer-links a {
+    color: white; /* Белый цвет ссылок */
+    text-decoration: none; /* Без подчеркивания */
+    margin: 0 15px; /* Горизонтальные отступы */
+}
+

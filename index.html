@@ -1,0 +1,148 @@
+<!DOCTYPE html> 
+<html lang="ru"> 
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Pion - Главная</title> 
+    
+    <!-- Подключение CSS файлов -->
+    <link rel="stylesheet" href="css/style.css"> <!-- Основные стили -->
+    <link rel="stylesheet" href="css/slider.css"> <!-- Стили слайдера -->
+    <link rel="stylesheet" href="css/components.css"> <!-- Стили компонентов -->
+    
+</head>
+<body>
+    <div class="header">
+        <h1>Pion</h1> 
+        
+        <!-- Основная навигация -->
+        <nav class="category-links">
+            <a href="index.html" class="category-link active">Главная</a> <!-- Текущая страница -->
+            <a href="about.html" class="category-link">О нас</a>
+            <a href="contacts.html" class="category-link">Контакты</a>
+        </nav>
+
+        <!-- Поисковая строка -->
+        <div class="search-box">
+            <input type="text" placeholder="Поиск товаров..." class="search-input"> <!-- Поле ввода -->
+        </div>
+
+        <!-- Иконки действий пользователя -->
+        <div class="header-icons">
+            <div class="icon-wrapper">
+                <img src="icon/profil2.png" alt="Профиль" class="icon"> <!-- Иконка профиля -->
+            </div>
+            <div class="icon-wrapper">
+                <img src="icon/love.png" alt="Избранное" class="icon"> <!-- Иконка избранного -->
+            </div>
+            <div class="icon-wrapper">
+                <img src="icon/korz.png" alt="Корзина" class="icon"> <!-- Иконка корзины -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Слайдер с рекламными баннерами -->
+    <div class="slider">
+        <div class="slide active">
+            <img src="rek/rek 1.jpg" alt="Распродажа 11.11"> <!-- Первый слайд -->
+        </div>
+        <div class="slide">
+            <img src="rek/rek 2.jpg" alt="Новая коллекция"> <!-- Второй слайд -->
+        </div>
+        <div class="slide">
+            <img src="rek/rek 3.jpg" alt="Upgrade Your Look"> <!-- Третий слайд -->
+        </div>
+
+        <!-- Кнопки управления слайдером -->
+        <button class="slider-btn prev-btn">‹</button> <!-- Назад -->
+        <button class="slider-btn next-btn">›</button> <!-- Вперед -->
+    </div>
+
+    <!-- Фильтры категорий товаров -->
+    <div class="category-filters">
+        <a href="#" class="category-link active" data-category="all">Все</a> <!-- Все товары -->
+        <a href="#" class="category-link" data-category="dress">Платья</a> <!-- Фильтр платьев -->
+        <a href="#" class="category-link" data-category="shoes">Туфли</a> <!-- Фильтр туфель -->
+        <a href="#" class="category-link" data-category="bag">Сумки</a> <!-- Фильтр сумок -->
+    </div>
+
+    <!-- Сетка товаров -->
+    <div class="products">
+
+        <div class="product-card" data-category="dress">
+            <img src="images/dress1.png" alt="Товар">
+            <h3>Платье</h3>
+            <p>15000 руб</p>
+            <button>в корзину</button> 
+        </div>
+        
+        <div class="product-card" data-category="dress">
+            <img src="images/dress2.png" alt="Товар">
+            <h3>Платье</h3>
+            <p>8000 руб</p>
+            <button>в корзину</button>
+        </div>
+        
+        <div class="product-card" data-category="shoes">
+            <img src="images/tuf1.png" alt="Товар">
+            <h3>Туфли</h3>
+            <p>4000 руб</p>
+            <button>в корзину</button>
+        </div>
+        
+        <div class="product-card" data-category="bag">
+            <img src="images/sum1.png" alt="Товар">
+            <h3>Сумка</h3>
+            <p>4000 руб</p>
+            <button>в корзину</button>
+        </div>
+        
+        <div class="product-card" data-category="bag">
+            <img src="images/sum2.png" alt="Товар">
+            <h3>Сумка</h3>
+            <p>45000 руб</p>
+            <button>в корзину</button>
+        </div>
+        
+        <div class="product-card" data-category="dress">
+            <img src="images/dress4.png" alt="Товар">
+            <h3>Платье</h3>
+            <p>3000 руб</p>
+            <button>в корзину</button>
+        </div>
+        
+        <div class="product-card" data-category="shoes">
+            <img src="images/tuf2.png" alt="Товар">
+            <h3>Туфли</h3>
+            <p>3500 руб</p>
+            <button>в корзину</button>
+        </div>
+        
+        <div class="product-card" data-category="dress">
+            <img src="images/dress3.png" alt="Товар">
+            <h3>Платье</h3>
+            <p>5000 руб</p>
+            <button>в корзину</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="footer-text">© Pion 2021–2025. Все права защищены.</p> 
+            <div class="footer-links"> 
+                <a href="contacts.html">Контакты</a>
+                <a href="about.html">О нас</a>
+                <a href="#">Социальные сети</a>
+                <a href="#">Подарочные карты</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Кнопка "Наверх" -->
+    <button class="scroll-to-top">↑</button> <!-- Для прокрутки в начало -->
+
+    <!-- Подключение JavaScript файлов -->
+    <script src="js/slider.js"></script> 
+    <script src="js/script.js"></script>
+</body>
+</html>
