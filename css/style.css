@@ -66,21 +66,26 @@ body {
 
 /* Сетка товаров */
 .products {
-    display: grid; /* Сеточное расположение */
-    grid-template-columns: repeat(4, 1fr); /* 4 колонки одинаковой ширины */
-    gap: 20px; /* Расстояние между карточками */
-    padding: 20px; /* Отступы вокруг сетки */
-    max-width: 1200px; /* Максимальная ширина */
-    margin: 0 auto; /* Центрирование по горизонтали */
+    display: flex; /* Включаем Flexbox */
+    flex-wrap: wrap; /* Разрешаем перенос на новую строку */
+    justify-content: center; /* Центрируем карточки */
+    gap: 20px; /* Отступы между карточками */
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
 /* Карточка товара */
 .product-card {
-    background: white; /* Белый фон */
-    border-radius: 8px; /* Закругленные углы */
-    padding: 15px; /* Отступы внутри */
-    text-align: center; /* Текст по центру */
-    box-shadow: 0 2px 5px #0000001a; /* Тень */
+    flex: 1 1 calc(25% - 20px); /* 4 карточки в строке (25% минус отступы) */
+    min-width: 250px; /* Минимальная ширина */
+    max-width: 280px; /* Максимальная ширина */
+    background: white;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 5px #0000001a;
+    box-sizing: border-box; /* Важно! padding включается в ширину */
 }
 
 .product-card img {
@@ -148,35 +153,36 @@ body {
 
 /* Для экранов меньше 1024px */
 @media (max-width: 1024px) {
-    .products {
-        grid-template-columns: repeat(3, 1fr); /* 3 колонки вместо 4 */
+    .product-card {
+        flex: 1 1 calc(33.333% - 20px); /* 3 карточки в строке */
     }
     
     .header {
-        flex-direction: column; /* Элементы в столбик */
-        gap: 15px; /* Расстояние между элементами */
+        flex-direction: column;
+        gap: 15px;
     }
 }
 
 /* Для экранов меньше 768px */
 @media (max-width: 768px) {
-    .products {
-        grid-template-columns: repeat(2, 1fr); /* 2 колонки */
+    .product-card {
+        flex: 1 1 calc(50% - 20px); /* 2 карточки в строке */
     }
     
     .category-links {
-        flex-wrap: wrap; /* Переносить ссылки на новую строку */
-        justify-content: center; /* Центрировать ссылки */
+        flex-wrap: wrap;
+        justify-content: center;
     }
 }
 
 /* Для экранов меньше 480px */
 @media (max-width: 480px) {
-    .products {
-        grid-template-columns: 1fr; /* 1 колонка (все карточки в столбик) */
+    .product-card {
+        flex: 1 1 100%; /* 1 карточка в строке */
+        max-width: 100%;
     }
     
     .header-icons {
-        gap: 20px; /* Меньшее расстояние между иконками */
+        gap: 20px;
     }
 }
